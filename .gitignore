@@ -1,0 +1,9 @@
+.env
+vector_store/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.bin
+*.faiss
